@@ -1,0 +1,33 @@
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin: 24px;
+  font-family: 'Zalando Sans', sans-serif;
+  background: #26262d;
+}
+
+h1,h2,h3,h4,h5{
+  font-family: 'Zalando Sans Expanded', sans-serif;
+  font-weight: 900;
+}
+
+#root{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 1670px;
+}
+@media (max-width: 650px) {
+  #root{
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 1250px) {
+  #root{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+
